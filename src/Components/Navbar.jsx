@@ -1,4 +1,4 @@
-import "../styles/navbar.css";
+import "../Styles/navbar.css";
 import namonveshfont from "../assets/namonvesh-logo.png";
 import { NavLink } from "react-router-dom";
 import { FaChevronDown } from "react-icons/fa"; // Import Icon
@@ -17,7 +17,11 @@ const Navbar = ({ onRegisterClick }) => {
 
   return (
     <nav className="navbar">
-      <div className="nav-logo" onClick={() => scrollToSection("home")} style={{ cursor: 'pointer' }}>
+      <div
+        className="nav-logo"
+        onClick={() => scrollToSection("home")}
+        style={{ cursor: "pointer" }}
+      >
         <img src={namonveshfont} alt="Pursuit Logo" />
       </div>
 
@@ -34,15 +38,21 @@ const Navbar = ({ onRegisterClick }) => {
               <span onClick={() => scrollToSection("hackathon")}>Srujan</span>
             </li>
             <li>
-              <span onClick={() => scrollToSection("projectexpo")}>Project Expo</span>
+              <span onClick={() => scrollToSection("projectexpo")}>
+                Project Expo
+              </span>
             </li>
             <li>
-              <span onClick={() => scrollToSection("conference")}>Conference</span>
+              <span onClick={() => scrollToSection("conference")}>
+                Conference
+              </span>
             </li>
           </ul>
         </li>
         <li>
-          <span onClick={() => scrollToSection("accommodation")}>Accommodation</span>
+          <span onClick={() => scrollToSection("accommodation")}>
+            Accommodation
+          </span>
         </li>
         <li>
           <span onClick={() => scrollToSection("gallery")}>Gallery</span>
@@ -59,7 +69,13 @@ const Navbar = ({ onRegisterClick }) => {
         <button className="neo-btn">
           <NavLink to="/login">Login</NavLink>
         </button>
-        <button className="neo-btn" onClick={(e) => { e.preventDefault(); onRegisterClick(); }}>
+        <button
+          className="neo-btn"
+          onClick={(e) => {
+            e.preventDefault();
+            onRegisterClick();
+          }}
+        >
           Register
         </button>
       </div>

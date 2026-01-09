@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import "../styles/hero.css";
+import "../Styles/hero.css";
 import PursuitName from "../assets/namonvesh-logo.png";
 import RocketImg from "../assets/rocket.png";
 import StatsStrip from "../Components/StatsStrip";
@@ -42,9 +42,7 @@ const Home = () => {
       <section className="hero" id="home">
         {/* Center Content */}
         <div className="hero-center">
-          <p className="hero-subtitle">
-            SSGMCE &nbsp;&nbsp;Presents
-          </p>
+          <p className="hero-subtitle">SSGMCE &nbsp;&nbsp;Presents</p>
 
           <img src={PursuitName} alt="Pursuit 2026" className="pursuit-name" />
         </div>
@@ -74,7 +72,10 @@ const Home = () => {
       <StatsStrip />
 
       {/* Events Showcase (Intro to Events) */}
-      <div style={{ paddingTop: "100px", paddingBottom: "50px" }} id="events-showcase">
+      <div
+        style={{ paddingTop: "100px", paddingBottom: "50px" }}
+        id="events-showcase"
+      >
         <EventShowcase />
       </div>
 
@@ -121,16 +122,18 @@ const Home = () => {
       </section>
 
       {/* Split Section: FAQs (Left) & Contact (Right) */}
-      <section id="faqs-contact-split" style={{
-        display: "flex",
-        flexWrap: "wrap",
-        gap: "20px",
-        padding: "50px 20px",
-        maxWidth: "1400px",
-        margin: "0 auto",
-        alignItems: "flex-start"
-      }}>
-
+      <section
+        id="faqs-contact-split"
+        style={{
+          display: "flex",
+          flexWrap: "wrap",
+          gap: "20px",
+          padding: "50px 20px",
+          maxWidth: "1400px",
+          margin: "0 auto",
+          alignItems: "flex-start",
+        }}
+      >
         {/* Left: FAQs */}
         <div style={{ flex: "1", minWidth: "300px" }} id="faqs">
           <FAQs />
@@ -140,7 +143,6 @@ const Home = () => {
         <div style={{ flex: "1", minWidth: "300px" }} id="contact">
           <ContactUs />
         </div>
-
       </section>
     </>
   );

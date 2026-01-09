@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import React, { useState } from "react";
-import "../styles/eventShowcase.css";
+import "../Styles/eventShowcase.css";
 import e1 from "../assets/events/e1.png";
 import e2 from "../assets/events/e2.png";
 import e3 from "../assets/events/e3.png";
@@ -67,13 +67,14 @@ const EventShowcase = () => {
 
               {/* Rocket Register Button */}
               <div
-                className={`register-rocket-btn ${launchingId === i ? "launching" : ""}`}
+                className={`register-rocket-btn ${
+                  launchingId === i ? "launching" : ""
+                }`}
                 onClick={() => handleLaunch(i, "/register")}
               >
                 <span>Register Now</span>
                 <div className="rocket-exhaust"></div>
               </div>
-
             </div>
           </div>
 
